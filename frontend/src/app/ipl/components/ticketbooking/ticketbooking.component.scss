@@ -1,0 +1,99 @@
+.ticket-booking-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fdfefe;
+  border: 1px solid #d1dce5;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.ticket-booking-container h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+}
+
+.ticket-booking-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ticket-booking-container label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+  color: #34495e;
+}
+
+.ticket-booking-container input,
+.ticket-booking-container select {
+  padding: 10px;
+  border: 1px solid #ccd6dd;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 14px;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.ticket-booking-container input:focus,
+.ticket-booking-container select:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.ticket-booking-container .error {
+  color: #e74c3c;
+  font-size: 13px;
+}
+
+.ticket-booking-container .success {
+  background-color: #eafaf1;
+  color: #27ae60;
+  border: 1px solid #2ecc71;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.ticket-booking-container .error p {
+  margin: 0;
+  padding: 10px;
+  background-color: #fdecea;
+  border: 1px solid #f5c6cb;
+  border-radius: 5px;
+}
+
+.ticket-booking-container button[type="submit"] {
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.ticket-booking-container button[type="submit"]:hover:not(:disabled) {
+  background-color: #34495e;
+}
+
+.ticket-booking-container button[disabled] {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}
+
+.ticket-booking-container .task-list {
+  display: inline-block;
+  margin-top: 15px;
+  text-align: center;
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.ticket-booking-container .task-list:hover {
+  text-decoration: underline;
+}

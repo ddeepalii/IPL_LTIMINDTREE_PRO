@@ -1,0 +1,99 @@
+.vote-form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f7f9fc;
+  border: 1px solid #d1dce5;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.vote-form-container h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+}
+
+.vote-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.vote-form-container label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+  color: #34495e;
+}
+
+.vote-form-container input,
+.vote-form-container select {
+  padding: 10px;
+  border: 1px solid #ccd6dd;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 14px;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.vote-form-container input:focus,
+.vote-form-container select:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.vote-form-container .error {
+  color: #e74c3c;
+  font-size: 13px;
+}
+
+.vote-form-container .success {
+  background-color: #eafaf1;
+  color: #27ae60;
+  border: 1px solid #2ecc71;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.vote-form-container .error p {
+  margin: 0;
+  padding: 10px;
+  background-color: #fdecea;
+  border: 1px solid #f5c6cb;
+  border-radius: 5px;
+}
+
+.vote-form-container button[type="submit"] {
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.vote-form-container button[type="submit"]:hover:not(:disabled) {
+  background-color: #34495e;
+}
+
+.vote-form-container button[disabled] {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}
+
+.vote-form-container .task-list {
+  display: inline-block;
+  margin-top: 15px;
+  text-align: center;
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.vote-form-container .task-list:hover {
+  text-decoration: underline;
+}

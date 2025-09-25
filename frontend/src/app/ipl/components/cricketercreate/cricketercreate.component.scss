@@ -1,0 +1,136 @@
+/* Container */
+.cricketer-form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #004ba0, #0088ff);
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.cricketer-form-container h2 {
+  color: #ffffff;
+  margin-bottom: 24px;
+  font-size: 32px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Form */
+form {
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Inputs & Selects */
+form input,
+form select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-bottom: 16px;
+  transition: border 0.3s;
+  box-sizing: border-box;
+}
+
+form input:focus,
+form select:focus {
+  border-color: #004ba0;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 75, 160, 0.1);
+}
+
+/* Error messages */
+.error {
+  color: #ffffff;
+  font-size: 13px;
+  margin-top: -12px;
+  margin-bottom: 16px;
+}
+
+.error small {
+  display: block;
+}
+
+.error p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Success message */
+.success {
+  color: #2e7d32;
+  background-color: #e8f5e9;
+  border: 1px solid #c8e6c9;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+/* Submit Button */
+form button[type="submit"] {
+  padding: 12px;
+  background-color: #004ba0;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+form button[type="submit"]:hover:enabled {
+  background-color: #0066cc;
+}
+
+form button[type="submit"]:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Dashboard Link */
+a.task-list {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #004ba0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+a.task-list:hover {
+  color: #0066cc;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  form {
+    padding: 30px 20px;
+  }
+
+  .cricketer-form-container h2 {
+    font-size: 26px;
+  }
+}
